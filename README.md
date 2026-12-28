@@ -129,4 +129,4 @@ For more examples on how to use the `launch-helm` module, please refer to the [e
 
 ## Contributing
 
-We welcome contributions to the `launch-helm` module. Please submit a pull request with your changes, and ensure that your code follows the existing code style and conventions.
+We welcome contributions to the `launch-helm` module. Only repository collaborators can open pull requests. Report bugs or suggest changes through [GitHub Issues](https://github.com/wandb/terraform-helm-launch/issues). Please ensure that your code follows the existing code style and conventions.
