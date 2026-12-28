@@ -5,5 +5,7 @@
 
 # Contributing to `terraform-helm-launch`
 
+Only repository collaborators can open pull requests. Report bugs or suggest changes through [GitHub Issues](https://github.com/wandb/terraform-helm-launch/issues).
+
 We at Weights & Biases ❤️ open source and welcome contributions from the community!
 This guide is `WIP` and will discus the development workflow and the internals of the `terraform-helm-launch` module.
